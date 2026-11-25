@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>PerfGuard AI - Project Report and Viva Presentation Guide</title>
+<style>
+  @page {
+    size: A4;
+    margin: 16mm 14mm 16mm 14mm;
+  }
+  * {
+    box-sizing: border-box;
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    color: #1e293b;
+    background-color: #ffffff;
+    font-size: 11pt;
+    line-height: 1.55;
+    margin: 0;
+    padding: 0;
+  }
+  .header-container {
+    border-bottom: 3px solid #2563eb;
+    padding-bottom: 12px;
+    margin-bottom: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+  }
+  .title-group h1 {
+    font-size: 22pt;
+    font-weight: 800;
+    color: #0f172a;
+    margin: 0 0 4px 0;
+    letter-spacing: -0.5px;
+  }
+  .title-group .subtitle {
+    font-size: 11pt;
+    color: #2563eb;
+    font-weight: 600;
+    margin: 0;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+  }
+  .meta-group {
+    text-align: right;
+    font-size: 9pt;
+    color: #64748b;
+  }
+  .badge {
+    display: inline-block;
+    padding: 3px 8px;
+    font-size: 8.5pt;
+    font-weight: 700;
+    border-radius: 4px;
+    background-color: #dbeafe;
+    color: #1e40af;
+    margin-top: 4px;
+  }
+
+  h2 {
+    font-size: 14pt;
+    font-weight: 700;
+    color: #0f172a;
+    border-left: 4px solid #2563eb;
+    padding-left: 10px;
+    margin-top: 22px;
+    margin-bottom: 10px;
+    page-break-after: avoid;
+  }
+  h3 {
+    font-size: 11.5pt;
+    font-weight: 600;
+    color: #1e3a8a;
+    margin-top: 14px;
+    margin-bottom: 6px;
+    page-break-after: avoid;
+  }
+
+  p {
+    margin: 0 0 10px 0;
+  }
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 12px 0 16px 0;
+    font-size: 9.5pt;
+    page-break-inside: avoid;
+  }
+  th {
+    background-color: #f1f5f9;
+    color: #0f172a;
+    font-weight: 700;
+    text-align: left;
+    padding: 8px 10px;
+    border: 1px solid #cbd5e1;
+  }
+  td {
+    padding: 7px 10px;
+    border: 1px solid #e2e8f0;
+    vertical-align: top;
+  }
+  tr:nth-child(even) td {
+    background-color: #f8fafc;
+  }
+
+  .callout {
+    background-color: #f0fdf4;
+    border-left: 4px solid #16a34a;
+    padding: 10px 14px;
+    border-radius: 0 6px 6px 0;
+    margin: 12px 0;
+    font-size: 10pt;
+    page-break-inside: avoid;
+  }
+  .callout-title {
+    font-weight: 700;
+    color: #15803d;
+    margin-bottom: 4px;
+  }
+
+  .callout-blue {
+    background-color: #eff6ff;
+    border-left: 4px solid #3b82f6;
+    padding: 10px 14px;
+    border-radius: 0 6px 6px 0;
+    margin: 12px 0;
+    font-size: 10pt;
+    page-break-inside: avoid;
+  }
+  .callout-blue .callout-title {
+    color: #1d4ed8;
+  }
+
+  .code-block {
+    background-color: #0f172a;
+    color: #f8fafc;
+    font-family: "Consolas", "Courier New", monospace;
+    font-size: 9pt;
+    padding: 10px 12px;
+    border-radius: 6px;
+    margin: 10px 0;
+    white-space: pre-wrap;
+    word-break: break-all;
+    page-break-inside: avoid;
+  }
+
+  .formula-box {
+    background-color: #f8fafc;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    padding: 10px 14px;
+    margin: 10px 0;
+    font-family: "Cambria Math", "Times New Roman", serif;
+    font-size: 11pt;
+    text-align: center;
+    color: #0f172a;
+    page-break-inside: avoid;
+  }
+
+  .page-break {
+    page-break-before: always;
+  }
+
+  .timeline-badge {
+    background-color: #2563eb;
+    color: white;
+    padding: 2px 7px;
+    border-radius: 12px;
+    font-weight: 700;
+    font-size: 8pt;
+  }
+
+  .viva-card {
+    background-color: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 6px;
+    padding: 10px 12px;
+    margin-bottom: 10px;
+    page-break-inside: avoid;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+  }
+  .viva-q {
+    font-weight: 700;
+    color: #0f172a;
+    font-size: 10pt;
+    margin-bottom: 4px;
+  }
+  .viva-a {
+    color: #334155;
+    font-size: 9.5pt;
+    font-style: italic;
+  }
+</style>
+</head>
+<body>
+
+<!-- Page 1 -->
+<div class="header-container">
+  <div class="title-group">
+    <h1>PerfGuard</h1>
+    <div class="subtitle">Application Performance & Intelligent Anomaly Detection System</div>
+  </div>
+  <div class="meta-group">
+    <div><strong>Domain:</strong> Cloud SRE & Deep Learning</div>
+    <div><strong>Tech Stack:</strong> PyTorch | FastAPI | React 19</div>
+    <div><span class="badge">10-Minute Presentation & Viva Report</span></div>
+  </div>
+</div>
+
+<div class="callout-blue">
+  <div class="callout-title">📌 Executive Summary</div>
+  <strong>PerfGuard</strong> is an end-to-end Application Performance Monitoring (APM) and intelligent anomaly detection system for modern distributed microservices. Unlike legacy monitoring tools that rely on fragile, hard-coded static thresholds (e.g., "CPU &gt; 80%"), PerfGuard employs an <strong>Unsupervised Deep Autoencoder Neural Network</strong> to continuously learn multivariate correlation baselines across 7 telemetry metrics in real time. When system behavior deviates from learned health patterns, PerfGuard flags the anomaly in under 2 seconds, isolates the root-cause metric via feature attribution, and generates an automated incident report with an actionable SRE remediation playbook.
+</div>
+
+<h2>1. 10-Minute Team Presentation Plan</h2>
+<p>This table allocates time across team members for a concise, high-impact 10-minute presentation before your professor or viva committee:</p>
+
+<table>
+  <thead>
+    <tr>
+      <th style="width: 14%;">Time</th>
+      <th style="width: 28%;">Presentation Section</th>
+      <th style="width: 43%;">Key Talking Points</th>
+      <th style="width: 15%;">Speaker</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><span class="timeline-badge">0:00 - 2:00</span></td>
+      <td><strong>1. Project Introduction & Problem</strong></td>
+      <td>What is PerfGuard? Why static threshold alerting (CloudWatch/Nagios) fails in distributed systems. Unsupervised learning objective.</td>
+      <td>Speaker 1</td>
+    </tr>
+    <tr>
+      <td><span class="timeline-badge">2:00 - 4:00</span></td>
+      <td><strong>2. Em Use Chesaru & Endhuku?</strong></td>
+      <td>Tech stack details: PyTorch (ML), FastAPI (Async backend), React 19 (Frontend), SQLite (Database). Technical justification for each.</td>
+      <td>Speaker 1 / 2</td>
+    </tr>
+    <tr>
+      <td><span class="timeline-badge">4:00 - 6:30</span></td>
+      <td><strong>3. Calculation & Code Deep-Dive</strong></td>
+      <td>Walkthrough of <code>autoencoder.py</code> and <code>data_processor.py</code>: Normalization, 3D latent bottleneck, MSE loss, dynamic 95th percentile threshold, and root-cause attribution.</td>
+      <td>Speaker 2</td>
+    </tr>
+    <tr>
+      <td><span class="timeline-badge">6:30 - 8:30</span></td>
+      <td><strong>4. Output & Live System Demo</strong></td>
+      <td>Live walkthrough of <code>http://localhost:5173</code>: Injecting a live "Memory Leak", showing red glowing anomaly markers, the reconstruction gauge, and auto-generated incident tickets.</td>
+      <td>Speaker 3</td>
+    </tr>
+    <tr>
+      <td><span class="timeline-badge">8:30 - 10:00</span></td>
+      <td><strong>5. Conclusion & Viva Defense</strong></td>
+      <td>Summarizing core advantages: Unsupervised, Multivariate, Explainable. Handling questions from the examination committee.</td>
+      <td>All Members</td>
+    </tr>
+  </tbody>
+</table>
+
+<h2>2. Em Use Chesaru & Endhuku Use Chesaru? (Tech Stack & Justification)</h2>
+
+<table>
+  <thead>
+    <tr>
+      <th style="width: 22%;">Technology</th>
+      <th style="width: 38%;">What It Does in the Project</th>
+      <th style="width: 40%;">Why We Chose It Over Alternatives</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>PyTorch (<code>torch.nn</code>)</strong></td>
+      <td>Constructs and runs the Deep Autoencoder network (<code>7 → 16 → 8 → 3 → 8 → 16 → 7</code>) with LeakyReLU activations and Batch Normalization.</td>
+      <td><strong>Unsupervised Learning:</strong> Production microservices rarely have labeled error logs. Autoencoders train purely on healthy traffic and flag unknown failures without human labeling.</td>
+    </tr>
+    <tr>
+      <td><strong>Python FastAPI + Uvicorn</strong></td>
+      <td>Asynchronous REST API running on <code>http://127.0.0.1:8000</code>. Provides endpoints for live telemetry, model training, and incident tracking.</td>
+      <td><strong>Sub-Millisecond Latency:</strong> Telemetry streams every 2 seconds. FastAPI handles non-blocking asynchronous event loops with automatic OpenAPI / Swagger documentation (<code>/docs</code>).</td>
+    </tr>
+    <tr>
+      <td><strong>React 19 + Vite + Tailwind</strong></td>
+      <td>Interactive single-page application dashboard running on <code>http://localhost:5173</code> across 8 modules.</td>
+      <td><strong>Zero Lag & High Rendering Speed:</strong> Re-renders 6 real-time metric graphs simultaneously without stuttering. Tailwind delivers a clean, professional SRE dark console aesthetic.</td>
+    </tr>
+    <tr>
+      <td><strong>Recharts Library</strong></td>
+      <td>Renders real-time SVG time-series charts for CPU, Memory, Latency, RPS, Error Rate, and Disk I/O.</td>
+      <td>Enables synchronized time scrubbers, dynamic gradient fills, and conditional highlight dots on anomaly timestamps.</td>
+    </tr>
+    <tr>
+      <td><strong>SQLite3 (<code>perfguard.db</code>)</strong></td>
+      <td>Embedded relational database storing telemetry history, service registries, and incident tickets.</td>
+      <td><strong>Zero-Configuration:</strong> No external database server (like PostgreSQL or MySQL) required. Provides atomic ACID transactions with zero network overhead.</td>
+    </tr>
+    <tr>
+      <td><strong>Scikit-Learn (<code>StandardScaler</code>)</strong></td>
+      <td>Standardizes raw performance metrics before passing them into the neural network.</td>
+      <td>Metrics have vastly different physical units (CPU is 0–100%, Response Time is 0–2000 ms). Z-score normalization prevents large metrics from dwarfing smaller ones.</td>
+    </tr>
+  </tbody>
+</table>
+
+<!-- Page 2 -->
+<div class="page-break"></div>
+
+<h2>3. Calculation Happens in This Code (ML Pipeline & Mathematics)</h2>
+<p>The entire mathematical calculation pipeline is implemented in <code>backend/ml/autoencoder.py</code> and <code>backend/ml/data_processor.py</code>. Here is how raw numbers become an anomaly decision:</p>
+
+<h3>Step 1: Metric Ingestion & Z-Score Normalization (<code>data_processor.py</code>)</h3>
+<p>Incoming telemetry is represented as a 7-dimensional vector across our 5 microservices:</p>
+<div class="formula-box">
+  $$X = [\text{cpu}, \text{memory}, \text{response\_time}, \text{request\_rate}, \text{error\_rate}, \text{network\_latency}, \text{disk\_io}]$$
+</div>
+<p>Each value is normalized using its mean ($\mu$) and standard deviation ($\sigma$):</p>
+<div class="formula-box">
+  $$z_i = \frac{x_i - \mu_i}{\sigma_i}$$
+</div>
+
+<h3>Step 2: Autoencoder Compression & Bottleneck Reconstruction (<code>autoencoder.py</code> Lines 28–54)</h3>
+<p>The normalized vector $z \in \mathbb{R}^7$ is compressed into a 3-dimensional latent manifold by the encoder, then reconstructed back into $\hat{z} \in \mathbb{R}^7$ by the decoder:</p>
+<div class="code-block">
+class AutoencoderNet(nn.Module):
+    def __init__(self, input_dim=7, latent_dim=3):
+        super().__init__()
+        self.encoder = nn.Sequential(
+            nn.Linear(input_dim, 16), nn.BatchNorm1d(16), nn.LeakyReLU(0.1),
+            nn.Linear(16, 8),         nn.BatchNorm1d(8),  nn.LeakyReLU(0.1),
+            nn.Linear(8, latent_dim)  # 3-Dimensional Latent Bottleneck
+        )
+        self.decoder = nn.Sequential(
+            nn.Linear(latent_dim, 8),  nn.BatchNorm1d(8),  nn.LeakyReLU(0.1),
+            nn.Linear(8, 16),          nn.BatchNorm1d(16), nn.LeakyReLU(0.1),
+            nn.Linear(16, input_dim)  # Reconstructed 7 Metrics
+        )
+    def forward(self, x):
+        return self.decoder(self.encoder(x))
+</div>
+
+<h3>Step 3: Mean Squared Error (MSE) Calculation (<code>autoencoder.py</code> Lines 223–225)</h3>
+<p>The reconstruction error represents the model's inability to regenerate the input. If metrics adhere to learned healthy correlations, the error is near zero:</p>
+<div class="formula-box">
+  $$\text{MSE} = \frac{1}{7} \sum_{i=1}^{7} (z_i - \hat{z}_i)^2$$
+</div>
+<div class="code-block">
+# Actual code from backend/ml/autoencoder.py:
+squared_errors = ((x_norm[0] - recon_norm[0]) ** 2)
+total_squared_error = float(np.sum(squared_errors))
+mse = float(np.mean(squared_errors))
+</div>
+
+<h3>Step 4: Dynamic Statistical Thresholding ($\tau = 0.4419$) (<code>autoencoder.py</code> Line 228)</h3>
+<p>Rather than setting an arbitrary manual threshold, PerfGuard computes the 95th percentile of MSE losses across clean baseline training data:</p>
+<div class="formula-box">
+  $$\tau = \text{Percentile}_{95}(\text{MSE}_{\text{training}})$$
+  $$\text{Decision} = \begin{cases} \text{ANOMALY}, & \text{if } \text{MSE} > \tau \\ \text{NORMAL}, & \text{if } \text{MSE} \le \tau \end{cases}$$
+</div>
+
+<h3>Step 5: Explainable Feature Attribution (Root-Cause Isolation) (<code>autoencoder.py</code> Lines 258–264)</h3>
+<p>To pinpoint exactly <em>which</em> metric triggered the anomaly, the system calculates the percentage contribution of each metric's squared error:</p>
+<div class="formula-box">
+  $$\text{Attribution}_i = \frac{(z_i - \hat{z}_i)^2}{\sum_{k=1}^7 (z_k - \hat{z}_k)^2} \times 100\%$$
+</div>
+<div class="callout">
+  <strong>Example:</strong> If a memory leak occurs, Memory Utilization will fail reconstruction ($z_{\text{mem}} - \hat{z}_{\text{mem}}$ is huge), resulting in an attribution score of <strong>82.4%</strong>. The engineer immediately knows memory is leaking without manual digging.
+</div>
+
+<!-- Page 3 -->
+<div class="page-break"></div>
+
+<h2>4. Output Ela Osthundhi? (Dataflow & The 8 UI Screens)</h2>
+
+<p>The end-to-end dataflow pipeline transfers calculated ML decisions to the user interface:</p>
+
+<div class="code-block" style="background-color: #f1f5f9; color: #0f172a; border: 1px solid #cbd5e1;">
+[Background Thread: monitor_service.py]
+    ──(Streams telemetry every 2s)──► [PyTorch Autoencoder Engine: autoencoder.py]
+                                              │
+    ┌─────────────────────────────────────────┴─────────────────────────────────────────┐
+    ▼                                                                                   ▼
+[Write to SQLite DB: perfguard.db]                                  [Expose JSON via FastAPI: main.py]
+- Stores metrics history                                            - GET /api/metrics/current
+- Auto-generates incident ticket                                    - GET /api/incidents
+    │                                                                                   │
+    └─────────────────────────────────────────┬─────────────────────────────────────────┘
+                                              ▼
+                             [React 19 Frontend: http://localhost:5173]
+                             - Polls /api/metrics/current every 2000 ms
+                             - Updates live charts, alert gauges, and incident logs
+</div>
+
+<h3>The 8 Functional Modules in the Frontend:</h3>
+<table>
+  <thead>
+    <tr>
+      <th style="width: 25%;">Dashboard Screen</th>
+      <th style="width: 75%;">What the User & Professor Sees</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>1. Overview</strong></td>
+      <td>High-level Fleet Health Score (0–100%), active alert badges, summary status of all 5 services, and an authentic <strong>Live Terminal Console</strong> displaying real-time background evaluation logs.</td>
+    </tr>
+    <tr>
+      <td><strong>2. Applications</strong></td>
+      <td>Tabular inventory of all 5 simulated microservices (<em>Payment Gateway, Authentication Service, E-Commerce API, Database Service, User Management</em>) tracking latency, error rates, and health badges.</td>
+    </tr>
+    <tr>
+      <td><strong>3. Live Metrics</strong></td>
+      <td>6 interactive, synchronized Recharts graphs for CPU, Memory, Latency, RPS, Error Rate, and Disk I/O. When an anomaly occurs, <strong>red glowing dots</strong> appear directly on the timeline.</td>
+    </tr>
+    <tr>
+      <td><strong>4. Anomaly Detector</strong></td>
+      <td>Real-time circular gauge comparing current MSE against the 0.4419 threshold, a horizontal feature attribution bar chart, and an interactive <strong>"What-If" Metric Simulator Sandbox</strong> with live sliders.</td>
+    </tr>
+    <tr>
+      <td><strong>5. Incident Log</strong></td>
+      <td>Automated incident tickets with severity levels, timestamps, root-cause hypotheses, actionable SRE checklists, and an <strong>Export CSV</strong> button.</td>
+    </tr>
+    <tr>
+      <td><strong>6. Dataset Management</strong></td>
+      <td>Historical telemetry repository (including <code>sample_performance_metrics.csv</code> with 1,600 rows), min/max/mean/std statistical distributions, and live CSV data preview.</td>
+    </tr>
+    <tr>
+      <td><strong>7. Model Training</strong></td>
+      <td>Interactive neural network diagram displaying layer dimensions, live training loss convergence curves, and epoch/batch hyperparameter controls with a <strong>Retrain Model</strong> button.</td>
+    </tr>
+    <tr>
+      <td><strong>8. Settings</strong></td>
+      <td>Configurable telemetry polling intervals (1s to 10s), sensitivity thresholds, and academic capstone project metadata.</td>
+    </tr>
+  </tbody>
+</table>
+
+<h2>5. Step-by-Step Live Demo Script for Sir/Examiners</h2>
+<ol>
+  <li><strong>Launch Application:</strong> Double-click <code>start_perfguard.bat</code> or open <code>http://localhost:5173</code> in your browser. Point out that the system status shows <em>"Monitoring Active"</em>.</li>
+  <li><strong>Show Baseline Operation:</strong> Navigate to <strong>Live Metrics</strong>. Point out that all 6 graphs show healthy diurnal oscillations with an overall system health of 100%.</li>
+  <li><strong>Inject Failure:</strong> Click the <strong>"Simulate Anomaly"</strong> dropdown in the top header and select <strong>"Memory Leak"</strong> (or "Thread Pool Exhaustion").</li>
+  <li><strong>Observe Real-Time Detection:</strong>
+    <ul>
+      <li>On <strong>Live Metrics</strong>, Memory Utilization climbs toward 95%, with bright red anomaly dots appearing on the timeline.</li>
+      <li>Switch to <strong>Anomaly Detector</strong>: The reconstruction gauge swings into the red alert zone (&gt; 0.4419), and the attribution bar chart highlights <em>Memory Utilization</em> at ~85%.</li>
+    </ul>
+  </li>
+  <li><strong>Review Incident Ticket:</strong> Switch to <strong>Incident Log</strong>. Point out that a new incident ticket was automatically created with a diagnosis ("Memory leak suspected in container heap") and an actionable SRE playbook. Click <strong>"Export CSV"</strong> to show data portability.</li>
+</ol>
+
+<!-- Page 4 -->
+<div class="page-break"></div>
+
+<h2>6. Top 5 Viva Questions & Winning Defense Answers</h2>
+
+<div class="viva-card">
+  <div class="viva-q">Q1: Why did you choose an Autoencoder instead of supervised algorithms like Random Forest or SVM?</div>
+  <div class="viva-a"><strong>Answer:</strong> "Sir, supervised algorithms require labeled training datasets containing examples of both normal and failure states. In enterprise cloud systems, failure modes are unpredictable and new zero-day bugs occur that have never been seen before. An Autoencoder is unsupervised: it trains exclusively on normal operational telemetry. When an unfamiliar failure pattern enters the system, the model cannot reconstruct it, resulting in high reconstruction error. This allows us to catch novel anomalies without pre-labeled data."</div>
+</div>
+
+<div class="viva-card">
+  <div class="viva-q">Q2: What is the purpose of the 3-dimensional latent bottleneck layer?</div>
+  <div class="viva-a"><strong>Answer:</strong> "Our raw telemetry consists of 7 metrics. By forcing these 7 dimensions through a tight 3-dimensional bottleneck layer, the neural network cannot simply memorize the data. Instead, it is mathematically forced to learn the latent correlations between metrics—for instance, how incoming request spikes naturally lead to proportional increases in CPU and memory usage."</div>
+</div>
+
+<div class="viva-card">
+  <div class="viva-q">Q3: How does the system determine which metric caused the incident?</div>
+  <div class="viva-a"><strong>Answer:</strong> "Through feature attribution implemented in <code>backend/ml/autoencoder.py</code>. After calculating the total Mean Squared Error, we evaluate the individual squared error for each of the 7 metrics: $(x_i - \hat{x}_i)^2 / \text{Total Error}$. The metric with the largest percentage error is isolated as the primary root-cause contributor."</div>
+</div>
+
+<div class="viva-card">
+  <div class="viva-q">Q4: Is the live telemetry hardcoded or generated in real time?</div>
+  <div class="viva-a"><strong>Answer:</strong> "It is completely dynamic and generated in real time, sir. An asynchronous background daemon in <code>backend/services/monitor_service.py</code> generates metric observations every 2 seconds using sinusoidal diurnal curves and Gaussian noise. Each tick is inserted into SQLite, evaluated live through the PyTorch model, and polled by the React frontend."</div>
+</div>
+
+<div class="viva-card">
+  <div class="viva-q">Q5: What makes this project more advanced than traditional threshold alerting?</div>
+  <div class="viva-a"><strong>Answer:</strong> "Static threshold rules only monitor single metrics in isolation (e.g. CPU &gt; 80%). They miss multivariate anomalies where multiple metrics are within nominal bounds but in an impossible correlated state (such as 45% CPU with 0 RPS traffic). PerfGuard catches multivariate pattern deviations and provides automated root-cause attribution, significantly reducing Mean Time to Detection (MTTD) and alert fatigue."</div>
+</div>
+
+<h2>7. Key Metrics & Service Profiles</h2>
+<table>
+  <thead>
+    <tr>
+      <th>Metric Name</th>
+      <th>Unit</th>
+      <th>Baseline Range</th>
+      <th>Anomaly Indicator</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr><td><strong>CPU Utilization</strong></td><td>%</td><td>15% – 65%</td><td>Sustained spike &gt; 85% or deadlock at moderate load</td></tr>
+    <tr><td><strong>Memory Utilization</strong></td><td>%</td><td>40% – 70%</td><td>Monotonic upward creep indicating uncollected heap leak</td></tr>
+    <tr><td><strong>Response Time</strong></td><td>ms</td><td>80 ms – 350 ms</td><td>Degradation &gt; 1,000 ms indicating downstream choke</td></tr>
+    <tr><td><strong>Request Rate</strong></td><td>rps</td><td>100 – 1,200 rps</td><td>Sudden surge or drop indicating traffic anomaly</td></tr>
+    <tr><td><strong>Error Rate</strong></td><td>%</td><td>0.0% – 1.0%</td><td>Elevation &gt; 5.0% HTTP 5xx server errors</td></tr>
+    <tr><td><strong>Network Latency</strong></td><td>ms</td><td>5 ms – 35 ms</td><td>Packet latency &gt; 200 ms indicating transit bottlenecks</td></tr>
+    <tr><td><strong>Disk I/O</strong></td><td>MB/s</td><td>5 – 50 MB/s</td><td>I/O lock &gt; 200 MB/s from unindexed query storms</td></tr>
+  </tbody>
+</table>
+
+</body>
+</html>
